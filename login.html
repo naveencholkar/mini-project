@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Online Library Login</title>
+  <style>
+    body {
+      background-image: url('https://images.unsplash.com/photo-1512820790803-83ca734da794');
+      background-size: cover;
+      font-family: Arial, sans-serif;
+      color: #333;
+    }
+    .login-box {
+      background-color: rgba(255, 255, 255, 0.9);
+      width: 350px;
+      margin: 150px auto;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0px 0px 10px gray;
+      text-align: center;
+    }
+    h1 {
+      color: darkblue;
+    }
+    input {
+      width: 90%;
+      padding: 8px;
+      margin: 8px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    input[type="submit"] {
+      background-color: darkblue;
+      color: white;
+      border: none;
+      width: 45%;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    input[type="submit"]:hover {
+      background-color: #004080;
+    }
+    a {
+      text-decoration: none;
+      color: darkred;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-box">
+    <img src="https://cdn-icons-png.flaticon.com/512/29/29302.png" width="90" height="90" alt="Library Logo">
+    <h1>Online Library Login</h1>
+
+    <!-- Form submits to login.php -->
+    <form action="login.php" method="post">
+      <input type="text" name="username" placeholder="Enter Username" required><br>
+      <input type="password" name="password" placeholder="Enter Password" required><br>
+      <input type="submit" value="Login">
+    </form>
+
+    <p>New user? <a href="register.html">Register here</a></p>
+  </div>
+
+</body>
+</html>
